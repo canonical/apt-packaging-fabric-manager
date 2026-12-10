@@ -34,7 +34,7 @@ Standards-Version: 4.1.4
 Package: nvidia-fabricmanager-620
 Architecture: amd64 arm64
 Depends:
- nvidia-kernel-common-620-server-620.70.06 [!i386],
+ nvidia-kernel-common-620-server-620.70.10 [!i386],
  ${misc:Depends}, ${shlibs:Depends}
 Provides: nvidia-fabricmanager
 Replaces: nvidia-fabricmanager
@@ -45,7 +45,7 @@ Description: Fabric Manager for NVSwitch based systems.
 Package: nvidia-fabricmanager-dev-620
 Architecture: amd64 arm64
 Depends:
- nvidia-kernel-common-620-server-620.70.06 [!i386],
+ nvidia-kernel-common-620-server-620.70.10 [!i386],
  ${misc:Depends}
 # Normally we would have a dev package depend on its runtime package. However
 # FM isn't a normal package. All the libs are in the dev package, and the
